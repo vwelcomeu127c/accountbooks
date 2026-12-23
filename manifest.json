@@ -1,0 +1,1 @@
+{"name": "Pocket Ledger", "short_name": "Ledger", "start_url": "./", "display": "standalone", "background_color": "#eef4ee", "theme_color": "#1f6b4a", "icons": [{"src": "icon.png", "sizes": "512x512", "type": "image/png"}]}
